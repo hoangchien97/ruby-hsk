@@ -28,7 +28,7 @@ export function AboutPageContent({
       <AboutHeaderBanner />
 
       {/* Section: Teacher Portrait & Academy Credentials */}
-      <AboutTeacherSection teacher={teacher} />
+      <AboutTeacherSection locale={locale} teacher={teacher} />
 
       {/* Section: Methodology detail */}
       <AboutMethodologySection />

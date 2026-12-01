@@ -13,6 +13,7 @@ import type { TeacherProfile } from "@/types/models";
 import { ScrollReveal, ScrollRevealItem } from "@/components/ui/scroll-reveal";
 
 interface AboutTeacherSectionProps {
+  locale: string;
   teacher: TeacherProfile | null;
 }
 
@@ -32,8 +33,14 @@ const TEACHER_IMAGE_URL =
  * Teacher Portrait & Academy Credentials section (About page).
  * Portrait sits left / content right, matching Stitch's about_new Teacher Spotlight layout.
  */
-export function AboutTeacherSection({ teacher }: AboutTeacherSectionProps) {
+export function AboutTeacherSection({ locale, teacher }: AboutTeacherSectionProps) {
   const t = useTranslations("About");
+  const isVi = locale === "vi";
+  const displayName = teacher?.full_name?.trim() || t("introTeacher");
+  const displayBio =
+    (isVi ? teacher?.bio_vi : teacher?.bio_en)?.trim() || t("teacherBio");
+  const displaySubtitle = teacher?.title?.trim() || t("foundingInstructor");
+  const avatarSrc = teacher?.avatar_url?.trim() || TEACHER_IMAGE_URL;
 
   return (
     <section className="app-section bg-[var(--color-surface-container-low)]">
@@ -44,8 +51,8 @@ export function AboutTeacherSection({ teacher }: AboutTeacherSectionProps) {
             <div className="relative group max-w-sm mx-auto lg:max-w-none">
               <div className="absolute inset-0 bg-gradient-to-br from-[var(--color-primary-container)] to-[var(--color-primary)] rounded-[var(--radius-3xl)] transform rotate-3 scale-105 opacity-20 group-hover:rotate-0 transition-transform duration-300" />
               <img
-                src={TEACHER_IMAGE_URL}
-                alt={t("introTeacher")}
+                src={avatarSrc}
+                alt={displayName}
                 className="relative z-10 w-full aspect-square object-cover rounded-[var(--radius-3xl)] shadow-[var(--shadow-coral)]"
               />
             </div>
@@ -55,13 +62,13 @@ export function AboutTeacherSection({ teacher }: AboutTeacherSectionProps) {
           <ScrollReveal className="w-full lg:w-2/3 space-y-8">
             <div>
               <span className="text-label-lg font-bold tracking-widest text-[var(--color-secondary)] uppercase">
-                {t("foundingInstructor")}
+                {displaySubtitle}
               </span>
               <h2 className="text-headline-lg md:text-[40px] font-bold text-[var(--color-on-surface)] mt-2 mb-4">
-                {t("introTeacher")}
+                {displayName}
               </h2>
               <p className="text-body-lg text-[var(--color-on-surface-variant)] leading-relaxed">
-                {t("teacherBio")}
+                {displayBio}
               </p>
             </div>
 

@@ -283,28 +283,120 @@
     "terms": "Terms of Service",
     "termsDesc": "Ruby HSK Terms of Service — rules when enrolling in Chinese language courses.",
     "tocLabel": "Table of Contents",
-    "placeholderContent": "Policy content will be updated by Ruby HSK according to official operating regulations. This is placeholder content in the boilerplate.",
+    "lastUpdatedLabel": "Last updated",
+    "lastUpdatedDate": "July 1, 2026",
     "privacySections": [
-      "Information We Collect",
-      "How We Use Information",
-      "Data Security",
-      "Information Sharing",
-      "Cookies & Tracking Technologies",
-      "Your Rights",
-      "Data Retention Period",
-      "Contact Us About Privacy"
+      {
+        "title": "1. Information We Collect",
+        "body": "When you request a consultation, enroll in a course, or contact Ruby HSK via our website, Zalo, or Facebook, we only collect information necessary to support your studies and recommend a suitable learning path:",
+        "items": [
+          "Full name, phone/Zalo number, and email address (if provided).",
+          "Learning goals, current HSK level, and preferred study schedule.",
+          "Consultation messages or feedback shared during your coursework.",
+          "Basic technical data (device type, browser, display language) used to keep the website reliable and fast."
+        ]
+      },
+      {
+        "title": "2. How We Use Information",
+        "body": "Ruby HSK uses student information transparently for the following purposes:",
+        "items": [
+          "Contacting you with a personalized HSK study roadmap, placement check, and class opening schedules.",
+          "Delivering study materials, assignments, class notices, and ongoing learning support.",
+          "Improving teaching quality, curriculum materials, and website usability.",
+          "Complying with applicable legal obligations when lawfully required."
+        ]
+      },
+      {
+        "title": "3. Data Security",
+        "body": "Ruby HSK implements appropriate technical and organizational safeguards to protect personal data against unauthorized access, loss, or unintended disclosure:",
+        "items": [
+          "All website traffic is encrypted in transit over HTTPS.",
+          "Consultation submissions are stored in a database protected by strict Row Level Security access controls.",
+          "Only Ruby HSK instructors and authorized student-support staff can access student contact records."
+        ]
+      },
+      {
+        "title": "4. Information Sharing",
+        "body": "Ruby HSK never sells, rents, or trades your personal information to third parties for marketing purposes. Information may only be shared in limited circumstances:",
+        "items": [
+          "With trusted infrastructure providers (hosting and database services) bound by data confidentiality obligations.",
+          "With your explicit consent (for example, featuring an HSK exam achievement testimonial).",
+          "When required by Vietnamese law or a competent authority."
+        ]
+      },
+      {
+        "title": "5. Cookies & Tracking Technologies",
+        "body": "The Ruby HSK website uses essential cookies and browser storage to remember your language preference (Vietnamese / English), theme mode (Light / Dark), and ensure core features work smoothly. You can disable or clear cookies anytime in your browser settings."
+      },
+      {
+        "title": "6. Your Rights",
+        "body": "You retain full control over the personal information you share with Ruby HSK:",
+        "items": [
+          "Request access to, correction of, or updates to your personal details.",
+          "Opt out of consultation follow-ups or class opening announcements.",
+          "Request deletion of your consultation records from Ruby HSK's system at any time."
+        ]
+      },
+      {
+        "title": "7. Data Retention Period",
+        "body": "Consultation records and student profiles are retained only as long as needed to provide consultation, instruction, and post-course support, or until you request removal."
+      },
+      {
+        "title": "8. Contact Us About Privacy",
+        "body": "If you have questions or requests regarding this Privacy Policy or your personal data, please contact Ruby HSK at tranhongngoc19122001@gmail.com, phone/Zalo 0965 322 136, or No. 4 - Cau Lao Road, O Dien Commune, Dan Phuong District, Hanoi, Vietnam."
+      }
     ],
     "termsSections": [
-      "Acceptance of Terms",
-      "Ruby HSK's Services",
-      "User Accounts",
-      "Course Enrollment",
-      "Payment & Refunds",
-      "Learning Policies",
-      "Content Ownership",
-      "Limitation of Liability",
-      "Changes to Terms",
-      "Contact"
+      {
+        "title": "1. Acceptance of Terms",
+        "body": "By accessing the Ruby HSK website or enrolling in Ruby HSK Chinese language courses, you confirm that you have read, understood, and agree to these Terms of Service. If you disagree with any part of these terms, please discontinue use and contact us for clarification."
+      },
+      {
+        "title": "2. Ruby HSK's Services",
+        "body": "Ruby HSK provides structured Chinese language training across HSK levels (HSK 1 to HSK 6), practical conversational Chinese, level assessment, and personalized study-path guidance in both online and in-person formats."
+      },
+      {
+        "title": "3. Registration & Account Information",
+        "body": "Students agree to provide accurate contact information (full name, phone/Zalo, email) when requesting consultation or enrolling so Ruby HSK can coordinate class placement and study materials promptly. Students are responsible for keeping any issued learning credentials confidential."
+      },
+      {
+        "title": "4. Course Enrollment & Class Placement",
+        "body": "Course enrollment is officially confirmed once the student completes roadmap consultation, confirms the class schedule, and settles tuition per Ruby HSK's enrollment notice. Classes maintain small group sizes to preserve direct instructor interaction."
+      },
+      {
+        "title": "5. Tuition, Deferral & Refunds",
+        "body": "Tuition fees and promotions are communicated clearly during consultation prior to class start:",
+        "items": [
+          "Students may request a class transfer or course deferral for valid reasons with advance notice to the instructor.",
+          "Refund requests (where applicable) follow the enrollment agreement and the proportion of remaining unattended sessions.",
+          "Any tuition inquiries are handled transparently via our official Zalo/Hotline: 0965 322 136."
+        ]
+      },
+      {
+        "title": "6. Learning Policies",
+        "body": "To achieve HSK certification goals and steady progress, students are expected to:",
+        "items": [
+          "Attend sessions on time, prepare lessons, and complete homework assigned by the instructor.",
+          "Notify the instructor in advance when absent to receive review materials or recordings (when available).",
+          "Maintain a respectful, supportive, and constructive classroom environment."
+        ]
+      },
+      {
+        "title": "7. Content & Curriculum Ownership",
+        "body": "All custom curricula, lecture slides, exercises, instructional videos, and website content are the intellectual property of Ruby HSK. Materials are licensed for personal study only and may not be copied, redistributed publicly, or resold without written permission."
+      },
+      {
+        "title": "8. Limitation of Liability",
+        "body": "Ruby HSK is committed to close guidance and structured teaching methods; however, actual HSK exam outcomes depend on each student's attendance and practice effort. Ruby HSK is not liable for internet outages or personal device issues on the student's side."
+      },
+      {
+        "title": "9. Changes to Terms",
+        "body": "Ruby HSK may update these Terms of Service to reflect evolving academic operations and applicable laws. The latest version will always be published on this page with its updated effective date."
+      },
+      {
+        "title": "10. Contact",
+        "body": "For any questions regarding these Terms of Service, please contact Ruby HSK via Hotline/Zalo: 0965 322 136, Email: tranhongngoc19122001@gmail.com, or No. 4 - Cau Lao Road, O Dien Commune, Dan Phuong District, Hanoi, Vietnam."
+      }
     ]
   },
   "NotFound": {

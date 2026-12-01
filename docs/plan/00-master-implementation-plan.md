@@ -90,7 +90,7 @@
 - **Files to touch:** every `src/app/[locale]/**/page.tsx`, `src/components/sections/*`, `messages/*.json`.
 - **Acceptance criteria:** No "placeholder"/"pending official profile" text visible to end users (unless the client explicitly accepts keeping it temporarily); every page is responsive at all 3 required breakpoints.
 - **Risk/notes:** This phase depends most heavily on **real content from the client** (Ruby HSK) — it can't be 100% finished by code alone.
-- **Status: significant progress** — real contact info, teacher bio, and stats exist in `src/lib/constants/site.ts`; contact/about/courses page components have since been implemented (see recent commits).
+- **Status: done.** All Phase 4 pages are complete: real stats & contact/teacher info in `src/lib/constants/site.ts` (fixed `15+` courses stat), Supabase-backed Courses with HSK 1–6 fallback, About page wired to Supabase `teacher_profile` with i18n fallback, Contact form wired to `contact_submissions`, full bilingual (VI/EN) Privacy Policy & Terms of Service replacing all placeholder copy, and Coming Soon / 404 / Loading polished with Phase 2 design tokens.
 
 ---
 

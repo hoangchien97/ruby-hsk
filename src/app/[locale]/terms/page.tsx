@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
-import { LegalPage } from '@/components/legal/legal-page';
+import { LegalPage, type LegalSection } from '@/components/legal/legal-page';
 
 export async function generateMetadata({
     params,
@@ -32,9 +32,11 @@ export default async function TermsPage({
     return (
         <LegalPage
             title={t('terms')}
+            description={t('termsDesc')}
+            lastUpdatedLabel={t('lastUpdatedLabel')}
+            lastUpdatedDate={t('lastUpdatedDate')}
             tocLabel={t('tocLabel')}
-            placeholderText={t('placeholderContent')}
-            sections={t.raw('termsSections')}
+            sections={t.raw('termsSections') as LegalSection[]}
         />
     );
 }

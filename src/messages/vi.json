@@ -283,28 +283,120 @@
     "terms": "Điều khoản sử dụng",
     "termsDesc": "Điều khoản sử dụng của Ruby HSK — quy định khi tham gia các khóa học tiếng Trung.",
     "tocLabel": "Mục lục",
-    "placeholderContent": "Nội dung chính sách sẽ được Ruby HSK cập nhật theo quy định vận hành chính thức. Đây là nội dung placeholder trong boilerplate.",
+    "lastUpdatedLabel": "Cập nhật lần cuối",
+    "lastUpdatedDate": "01/07/2026",
     "privacySections": [
-      "Thông tin chúng tôi thu thập",
-      "Mục đích sử dụng thông tin",
-      "Bảo mật dữ liệu",
-      "Chia sẻ thông tin",
-      "Cookies và công nghệ theo dõi",
-      "Quyền của người dùng",
-      "Thời gian lưu trữ dữ liệu",
-      "Liên hệ về bảo mật"
+      {
+        "title": "1. Thông tin chúng tôi thu thập",
+        "body": "Khi bạn đăng ký tư vấn, ghi danh khóa học hoặc liên hệ với Ruby HSK qua website, Zalo hay Facebook, chúng tôi chỉ thu thập các thông tin cần thiết để hỗ trợ học tập và tư vấn lộ trình phù hợp:",
+        "items": [
+          "Họ và tên, số điện thoại/Zalo và địa chỉ email (nếu bạn cung cấp).",
+          "Mục tiêu học tập, trình độ HSK hiện tại và lịch học mong muốn.",
+          "Nội dung trao đổi tư vấn hoặc phản hồi trong quá trình học tập.",
+          "Dữ liệu kỹ thuật cơ bản (loại thiết bị, trình duyệt, ngôn ngữ hiển thị) nhằm cải thiện trải nghiệm truy cập website."
+        ]
+      },
+      {
+        "title": "2. Mục đích sử dụng thông tin",
+        "body": "Thông tin cá nhân của học viên được Ruby HSK sử dụng minh bạch cho các mục đích sau:",
+        "items": [
+          "Liên hệ tư vấn lộ trình học HSK, sắp xếp kiểm tra đầu vào và thông báo lịch khai giảng.",
+          "Gửi tài liệu học tập, bài tập, thông báo lớp học và hỗ trợ giải đáp trong suốt khóa học.",
+          "Cải thiện chất lượng giảng dạy, nội dung khóa học và trải nghiệm sử dụng website.",
+          "Thực hiện các nghĩa vụ pháp lý khi có yêu cầu hợp pháp từ cơ quan có thẩm quyền."
+        ]
+      },
+      {
+        "title": "3. Bảo mật dữ liệu",
+        "body": "Ruby HSK áp dụng các biện pháp kỹ thuật và quản trị phù hợp để bảo vệ dữ liệu cá nhân khỏi truy cập trái phép, mất mát hoặc tiết lộ ngoài ý muốn:",
+        "items": [
+          "Kết nối truyền tải dữ liệu trên website được mã hóa qua giao thức HTTPS.",
+          "Dữ liệu đăng ký tư vấn được lưu trữ trên hệ thống cơ sở dữ liệu có phân quyền truy cập nghiêm ngặt (Row Level Security).",
+          "Chỉ giảng viên và nhân sự phụ trách tư vấn của Ruby HSK mới có quyền truy cập thông tin phục vụ hỗ trợ học viên."
+        ]
+      },
+      {
+        "title": "4. Chia sẻ thông tin",
+        "body": "Ruby HSK cam kết không bán, cho thuê hoặc trao đổi thông tin cá nhân của học viên cho bên thứ ba vì mục đích thương mại. Thông tin chỉ có thể được chia sẻ trong các trường hợp giới hạn sau:",
+        "items": [
+          "Các nhà cung cấp hạ tầng kỹ thuật (lưu trữ website, cơ sở dữ liệu) hoạt động theo cam kết bảo mật dữ liệu.",
+          "Khi có sự đồng ý rõ ràng từ chính học viên (ví dụ: chia sẻ thành tích đỗ HSK kèm tên/ảnh).",
+          "Khi có yêu cầu bắt buộc theo quy định của pháp luật Việt Nam."
+        ]
+      },
+      {
+        "title": "5. Cookies và công nghệ theo dõi",
+        "body": "Website Ruby HSK sử dụng cookies và bộ nhớ trình duyệt thiết yếu để ghi nhớ tùy chọn ngôn ngữ (Tiếng Việt / English), chế độ giao diện (Sáng / Tối) và đảm bảo các chức năng hoạt động ổn định. Bạn có thể tắt hoặc xóa cookies bất cứ lúc nào trong phần cài đặt trình duyệt."
+      },
+      {
+        "title": "6. Quyền của người dùng",
+        "body": "Bạn có đầy đủ quyền đối với dữ liệu cá nhân đã cung cấp cho Ruby HSK:",
+        "items": [
+          "Yêu cầu xem, chỉnh sửa hoặc cập nhật thông tin cá nhân của mình.",
+          "Yêu cầu ngừng nhận tin nhắn tư vấn hoặc thông báo lịch khai giảng.",
+          "Yêu cầu xóa dữ liệu đăng ký tư vấn khỏi hệ thống của Ruby HSK bất cứ lúc nào."
+        ]
+      },
+      {
+        "title": "7. Thời gian lưu trữ dữ liệu",
+        "body": "Thông tin đăng ký tư vấn và hồ sơ học viên được lưu trữ trong thời gian cần thiết để phục vụ quá trình tư vấn, giảng dạy và chăm sóc sau khóa học, hoặc cho đến khi bạn gửi yêu cầu xóa thông tin."
+      },
+      {
+        "title": "8. Liên hệ về bảo mật",
+        "body": "Nếu bạn có câu hỏi hoặc yêu cầu liên quan đến Chính sách bảo mật và dữ liệu cá nhân, vui lòng liên hệ trực tiếp Ruby HSK qua email tranhongngoc19122001@gmail.com, hotline/Zalo 0965 322 136, hoặc địa chỉ Số 4 - Xóm Cầu Lão, Xã Ô Diên, Huyện Đan Phượng, Hà Nội."
+      }
     ],
     "termsSections": [
-      "Chấp nhận điều khoản",
-      "Dịch vụ của Ruby HSK",
-      "Tài khoản người dùng",
-      "Đăng ký khóa học",
-      "Thanh toán và hoàn phí",
-      "Quy định học tập",
-      "Quyền sở hữu nội dung",
-      "Giới hạn trách nhiệm",
-      "Thay đổi điều khoản",
-      "Liên hệ"
+      {
+        "title": "1. Chấp nhận điều khoản",
+        "body": "Khi truy cập website Ruby HSK hoặc đăng ký tham gia các khóa học tiếng Trung của Ruby HSK, bạn xác nhận đã đọc, hiểu và đồng ý tuân thủ các Điều khoản sử dụng này. Nếu không đồng ý với bất kỳ nội dung nào, vui lòng ngừng sử dụng website và liên hệ chúng tôi để được giải đáp."
+      },
+      {
+        "title": "2. Dịch vụ của Ruby HSK",
+        "body": "Ruby HSK cung cấp các chương trình đào tạo tiếng Trung theo lộ trình HSK (HSK 1 đến HSK 6), tiếng Trung giao tiếp, kiểm tra đầu vào và tư vấn lộ trình học cá nhân hóa theo hình thức trực tuyến (Online) hoặc trực tiếp (Offline)."
+      },
+      {
+        "title": "3. Thông tin đăng ký và tài khoản",
+        "body": "Học viên cam kết cung cấp thông tin chính xác (họ tên, số điện thoại/Zalo, email) khi đăng ký tư vấn và ghi danh để Ruby HSK có thể liên hệ, xếp lớp và gửi tài liệu học tập kịp thời. Học viên tự chịu trách nhiệm bảo mật thông tin tài khoản học tập (nếu có)."
+      },
+      {
+        "title": "4. Đăng ký khóa học và xếp lớp",
+        "body": "Việc đăng ký khóa học chỉ được xác nhận chính thức sau khi học viên hoàn tất tư vấn lộ trình, xác nhận lịch học và hoàn thành học phí theo thông báo của Ruby HSK. Lớp học duy trì sĩ số nhỏ để đảm bảo chất lượng tương tác giữa giảng viên và từng học viên."
+      },
+      {
+        "title": "5. Học phí, bảo lưu và hoàn phí",
+        "body": "Mức học phí và ưu đãi được công bố minh bạch khi tư vấn trước lúc khai giảng:",
+        "items": [
+          "Học viên có thể đề nghị chuyển lớp hoặc bảo lưu khóa học nếu có lý do chính đáng và thông báo trước cho giảng viên.",
+          "Chính sách hoàn phí (nếu phát sinh) được áp dụng theo thỏa thuận cụ thể khi ghi danh và tỷ lệ buổi học chưa tham gia.",
+          "Mọi thắc mắc về học phí sẽ được trao đổi trực tiếp, rõ ràng qua Zalo/Hotline chính thức 0965 322 136."
+        ]
+      },
+      {
+        "title": "6. Quy định học tập",
+        "body": "Để đạt mục tiêu chứng chỉ HSK và tiến bộ bền vững, học viên cần phối hợp thực hiện:",
+        "items": [
+          "Tham gia lớp học đúng giờ, chuẩn bị bài và hoàn thành bài tập về nhà theo hướng dẫn của giảng viên.",
+          "Thông báo trước khi vắng mặt để được hỗ trợ tài liệu hoặc video ôn tập (nếu lớp có ghi hình).",
+          "Giữ thái độ tôn trọng, tích cực và xây dựng môi trường học tập văn minh."
+        ]
+      },
+      {
+        "title": "7. Quyền sở hữu nội dung và giáo trình",
+        "body": "Toàn bộ giáo trình biên soạn riêng, slide bài giảng, bài tập, video hướng dẫn và nội dung trên website thuộc quyền sở hữu trí tuệ của Ruby HSK. Học viên được sử dụng cho mục đích tự học cá nhân và không được sao chép, chia sẻ công khai hoặc kinh doanh lại khi chưa có sự đồng ý bằng văn bản."
+      },
+      {
+        "title": "8. Giới hạn trách nhiệm",
+        "body": "Ruby HSK cam kết đồng hành sát sao và cung cấp phương pháp giảng dạy chuẩn hóa; tuy nhiên kết quả thi HSK thực tế phụ thuộc vào sự chuyên cần và nỗ lực ôn luyện của từng học viên. Ruby HSK không chịu trách nhiệm đối với các sự cố đường truyền mạng hoặc thiết bị cá nhân từ phía học viên."
+      },
+      {
+        "title": "9. Thay đổi điều khoản",
+        "body": "Ruby HSK có quyền cập nhật Điều khoản sử dụng để phù hợp với hoạt động đào tạo và quy định pháp luật hiện hành. Phiên bản cập nhật sẽ được công bố công khai trên trang này kèm ngày hiệu lực mới nhất."
+      },
+      {
+        "title": "10. Thông tin liên hệ",
+        "body": "Mọi câu hỏi liên quan đến Điều khoản sử dụng, vui lòng liên hệ Ruby HSK qua Hotline/Zalo: 0965 322 136, Email: tranhongngoc19122001@gmail.com, hoặc địa chỉ Số 4 - Xóm Cầu Lão, Xã Ô Diên, Huyện Đan Phượng, Hà Nội."
+      }
     ]
   },
   "NotFound": {
